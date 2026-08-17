@@ -49,4 +49,4 @@ Building this capstone involved overcoming tricky technical hurdles where AI ass
 ---
 
 ## 4. Conclusion & Key Learnings
-This capstone successfully bridges modern 3D graphics, reactive state management, and AI-driven workflows. By combining disciplined human code review with advanced AI assistance (Claude Code/Cursor), I built a robust, responsive, and production-ready frontend application.
+This capstone successfully bridges modern 3D graphics, reactive state management, and AI-driven workflows. By combining disciplined human code review with advanced AI assistance ( Claude Code/Cursor), I built a robust, responsive, and production-ready frontend application. compleetd the data
